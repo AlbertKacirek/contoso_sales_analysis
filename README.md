@@ -167,7 +167,7 @@ Query: [retention_analysis](./sql/03_retention_analysis.sql)
 ## Project Structure
 
 ```text
-contoso-sales-analysis
+contoso_sales_analysis/
 │
 ├── README.md
 │
