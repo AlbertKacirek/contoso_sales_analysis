@@ -10,7 +10,7 @@ The project uses SQL techniques including CTEs, window functions, aggregations, 
 
 ## Dataset
 
-This project uses the **Contoso 100K** dataset from Luke Barousse's Intermediate SQL for Data Analytics course. The dataset contains transactional sales and customer information from Contoso, a fictional retail company.
+This project uses the **Contoso 100K** dataset, which contains transactional sales and customer information from Contoso, a fictional retail company.
 
 The analysis primarily uses:
 
@@ -19,9 +19,7 @@ The analysis primarily uses:
 
 A reusable `cohort_analysis` view was created from these tables to support the customer segmentation, cohort, and retention analyses.
 
-**Dataset Source:** [Contoso 100K — Luke Barousse Intermediate SQL Course](https://github.com/lukebarousse/Int_SQL_Data_Analytics_Course/releases)
-
-**Course Repository:** [Intermediate SQL for Data Analytics](https://github.com/lukebarousse/Int_SQL_Data_Analytics_Course)
+**Dataset Source:** [Contoso 100K](https://github.com/lukebarousse/Int_SQL_Data_Analytics_Course/releases)
 
 ## Tools Used
 
@@ -29,7 +27,7 @@ A reusable `cohort_analysis` view was created from these tables to support the c
 - **DBeaver** — database exploration and SQL development
 - **Visual Studio Code** — project organization and README documentation
 - **Python / Matplotlib** — data visualization
-- **GitHub** — repository hosting and project documentation
+- **Git / GitHub** — version control, repository hosting, and project documentation
 
 ## Business Questions
 
@@ -169,7 +167,7 @@ Query: [retention_analysis](./sql/03_retention_analysis.sql)
 ## Project Structure
 
 ```text
-contoso-sales-analysis/
+contoso-sales-analysis
 │
 ├── README.md
 │
@@ -203,10 +201,8 @@ contoso-sales-analysis/
 
 ## Acknowledgments
 
-This project was inspired by Luke Barousse's **Intermediate SQL for Data Analytics** course. The course provided the Contoso 100K dataset and the foundation for practicing intermediate SQL concepts.
+This project was developed while following Luke Barousse's **Intermediate SQL for Data Analytics** course, which provided the Contoso 100K dataset and the foundation for the analysis.
 
-I used the project to apply and further develop SQL skills including CTEs, window functions, views, percentile-based customer segmentation, cohort analysis, retention analysis, data validation, and analytical interpretation and reporting.
+I expanded on the project through additional SQL validation, documentation, visualizations, analytical interpretation, and portfolio-focused presentation.
 
-**Course Repository:** [Luke Barousse — Intermediate SQL for Data Analytics](https://github.com/lukebarousse/Int_SQL_Data_Analytics_Course)
-
-**Course:** [Intermediate SQL for Data Analytics](https://www.youtube.com/watch?v=QKIGsShyEsQ&list=PL_CkpxkuPiT-RJ7zBfHVWwgltEWIVwrwb&index=9)
+**Course:** [Intermediate SQL for Data Analytics](https://www.youtube.com/watch?v=QKIGsShyEsQ&list=PL_CkpxkuPiT-RJ7zBfHVWwgltEWIVwrwb&index=8)
